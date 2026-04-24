@@ -1,0 +1,9 @@
+C:\Users\Gonya\source\repos\Echo Runner\Echo Runner\bin\Debug\Echo Runner.exe.config
+C:\Users\Gonya\source\repos\Echo Runner\Echo Runner\bin\Debug\Echo Runner.exe
+C:\Users\Gonya\source\repos\Echo Runner\Echo Runner\bin\Debug\Echo Runner.pdb
+C:\Users\Gonya\source\repos\Echo Runner\Echo Runner\obj\Debug\Echo Runner.csproj.AssemblyReference.cache
+C:\Users\Gonya\source\repos\Echo Runner\Echo Runner\obj\Debug\Echo_Runner.Properties.Resources.resources
+C:\Users\Gonya\source\repos\Echo Runner\Echo Runner\obj\Debug\Echo Runner.csproj.GenerateResource.cache
+C:\Users\Gonya\source\repos\Echo Runner\Echo Runner\obj\Debug\Echo Runner.csproj.CoreCompileInputs.cache
+C:\Users\Gonya\source\repos\Echo Runner\Echo Runner\obj\Debug\Echo Runner.exe
+C:\Users\Gonya\source\repos\Echo Runner\Echo Runner\obj\Debug\Echo Runner.pdb
